@@ -1,0 +1,42 @@
+# Local references, planning, and tooling
+/docs/
+/.scratch/
+/.agents/
+/.codex/
+/.worktrees/
+/AGENTS.md
+/GLOSSARY.md
+/skills-lock.json
+.DS_Store
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+secrets.json
+credentials.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+build/
+dist/
+
+# Agent identity, runtime storage, and logs
+.uagents/
+private_keys.json
+*_data.json
+storage/
+*.db
+*.sqlite*
+*.log
